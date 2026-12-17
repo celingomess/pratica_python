@@ -21,3 +21,9 @@ elif media >= 5 and media <= 6.9:
 else:
     print("Você está reprovado")        
 
+if media >= 7:
+    print("Parabéns você está Aprovado!")
+elif media >= 5 and media <= 6.9:
+    print("Você está de recuperação")
+else:
+    print("Você está reprovado")        
